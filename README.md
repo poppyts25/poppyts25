@@ -1,7 +1,6 @@
 # 👋 Hey there! I'm Poppy Sessions
 🚀 **BSc Computer Science Graduate**  
 🌍 Passionate about data analysis, algorithms, and creating meaningful applications  
-📌 Currently working on **15-Minute-Cities**, analyzing global accessibility to amenities
 
 ---
 
@@ -21,7 +20,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ---
 
-### 🚀 **Featured Projects**
+### 🚀 **Featured Uni Projects**
 #### 🌍 [15-Minute-Cities](https://github.com/poppyts25/15-Minute-Cities)
 - 🌆 Application analyzing 15-minute access to amenities globally
 - 🔹 Visualizations and accessibility metrics
@@ -45,8 +44,8 @@
 ---
 
 ### 🚀 **Current Goals**
-- 🎯 Expanding **15-Minute-Cities** with more detailed accessibility analysis
 - 🌍 Improving coding skills by exploring and learning new programming languages
+- 🎄 Completing Advent of Code challenges throughout December ([Repo Here](https://github.com/poppyts25/advent-of-code-26))
 
 ---
 
